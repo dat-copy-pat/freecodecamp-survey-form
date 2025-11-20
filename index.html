@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <title>Responsive Web Design v8 #1</title>
+</head>
+<body>
+    <header>
+        <h1 id="title">I CAN'T GET NO</h1>
+        <p id="description">Esto debería ser una encuesta de satisfacción.</p>
+    </header>
+
+    <main>
+        <form id="survey-form" action="#" method="POST">
+            <section class="datos">
+                <fieldset>
+                    <label for="name">Nombre (obligatorio):</label>
+                    <input id="name" type="text" name="name" required placeholder="Pepe">
+
+                    <label for="email">Email (obligatorio):</label>
+                    <input id="email" type="email" name="email" placeholder="mail@topito.com" required>
+
+                    <label for="phone">Teléfono:</label>
+                    <input id="phone" type="tel" name="phone" maxlength="20" placeholder="+598 99 000 111" pattern="^[0-9+\s-()]+$">
+                </fieldset>    
+            </section> 
+            
+            <section class="form-section">
+                <fieldset>
+                    <label for="dropdown">¿Te gusta contestar encuestas?</label>
+                    <select name="satisfaction" id="dropdown">
+                        <option value="no">No</option>
+                        <option value="tampoco">Tampoco</option>
+                    </select>
+                </fieldset>
+            </section>
+
+            <section class="form-section">
+                <fieldset>
+                    <legend>¿Te gusta contestar con radio buttons?</legend>
+                    <label><input id="yes-option" type="radio" name="radio-buttons" value="yes">Sip</label>
+                    <label><input id="no-option" type="radio" name="radio-buttons" value="no">Nop</label>
+                </fieldset>
+            </section> 
+
+            <section class="form-section">
+                <fieldset>
+                    <label for="comments">¿Querés dejar un comentario?</label>
+                    <textarea cols="30" rows="10" name="comments" id="comments" placeholder="Francamente, no se me ocurre nada."></textarea>
+                </fieldset>
+                </section>
+
+            <section class="form-section">
+                <fieldset>
+                    <legend>¿Cómo te enteraste de este sitio genial?</legend>
+                    <label><input type="checkbox" id="ads" name="source" value="social-media">Redes Sociales</label>
+                    <label><input type="checkbox" id="recommendation" name="source" value="friend-recommendation">Me contó un pajarito</label>
+                    <label><input type="checkbox" id="clarin" name="source" value="radio-clarin">Radio Clarín</label>
+                </fieldset>
+            </section>
+
+            <button id="submit" type="submit">Enviar</button>
+        </form>
+    </main>
+</body>
+</html>
+
